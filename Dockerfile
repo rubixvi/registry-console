@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-ARG TRIVY_IMAGE=ghcr.io/aquasecurity/trivy:0.77.0
+ARG TRIVY_IMAGE=ghcr.io/aquasecurity/trivy:canary
 
 FROM ${TRIVY_IMAGE} AS scanner
 
