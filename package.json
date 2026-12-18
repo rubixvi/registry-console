@@ -27,7 +27,7 @@
     "secret:rotate": "node --env-file=.env scripts/rotate-key.mjs"
   },
   "engines": {
-    "node": ">=24.24.0 <25 || >=26.15.0",
+    "node": ">=24.24.0 <25 || >=26.15.1",
     "pnpm": ">=10"
   },
   "dependencies": {
@@ -37,12 +37,12 @@
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
     "ldapts": "9.3.6",
-    "lucide-react": "1.92.0",
-    "next": "16.5.2",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
     "openid-client": "6.9.1",
     "qrcode": "1.5.4",
-    "radix-ui": "^1.8.4",
+    "radix-ui": "^1.9.0",
     "react": "19.3.1",
     "react-day-picker": "^10.0.3",
     "react-dom": "19.3.1",
